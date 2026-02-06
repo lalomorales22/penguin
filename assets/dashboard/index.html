@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Penguin Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="/dashboard/styles.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="bg">
+      <span class="orb orb-one"></span>
+      <span class="orb orb-two"></span>
+      <span class="orb orb-three"></span>
+    </div>
+
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Local-first agent control plane</p>
+        <h1>Penguin Dashboard</h1>
+        <p class="subtitle">Runs, inbox, memory, and system pulse in one view.</p>
+      </div>
+      <div class="hero-card">
+        <div class="status-block">
+          <span class="label">System</span>
+          <span id="statusText" class="value">loading…</span>
+        </div>
+        <div class="status-block">
+          <span class="label">Uptime</span>
+          <span id="uptimeText" class="value">--</span>
+        </div>
+        <div class="status-block">
+          <span class="label">Active Runs</span>
+          <span id="activeRunsText" class="value">--</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="panel command-deck">
+        <div class="panel-header">
+          <h2>Command Deck</h2>
+          <span class="pill">GUI ⇄ CLI</span>
+        </div>
+        <div class="panel-body">
+          <div class="controls">
+            <input id="hatchNameInput" type="text" placeholder="Workspace name" />
+            <input id="hatchDescriptionInput" type="text" placeholder="Description" />
+            <button id="hatchButton">Hatch</button>
+          </div>
+          <div class="controls">
+            <input id="runTaskInput" type="text" placeholder="Run task (slide start)" />
+            <select id="runModeSelect">
+              <option value="autonomous">autonomous</option>
+              <option value="interactive">interactive</option>
+            </select>
+            <button id="runStartButton">Slide Start</button>
+            <button id="preenButton">Preen</button>
+          </div>
+          <div id="commandResult" class="result">
+            Use buttons to run common commands without terminal tabs.
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Runs</h2>
+          <span id="runsCount" class="pill">0</span>
+        </div>
+        <div id="runsList" class="panel-body list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Inbox</h2>
+          <span id="inboxCount" class="pill">0</span>
+        </div>
+        <div id="inboxList" class="panel-body list"></div>
+      </section>
+
+      <section class="panel memory">
+        <div class="panel-header">
+          <h2>Memory</h2>
+          <span id="memoryCount" class="pill">0</span>
+        </div>
+        <div class="panel-body">
+          <div class="controls">
+            <select id="ollamaModelSelect">
+              <option value="">No local model selected</option>
+            </select>
+            <button id="refreshModelsButton">Refresh Models</button>
+            <button id="connectModelButton">Use Model</button>
+          </div>
+          <div id="ollamaStatusText" class="result">Ollama status: not checked.</div>
+          <div class="controls">
+            <input id="searchInput" type="text" placeholder="Search memory…" />
+            <select id="searchMode">
+              <option value="semantic">Semantic</option>
+              <option value="fulltext">Full-text</option>
+            </select>
+            <button id="searchButton">Search</button>
+          </div>
+          <div class="controls">
+            <input id="askInput" type="text" placeholder="Ask local memory (and Ollama if selected)…" />
+            <button id="askButton">Ask</button>
+          </div>
+          <div id="memoryList" class="list"></div>
+        </div>
+      </section>
+
+      <section class="panel logs">
+        <div class="panel-header">
+          <h2>Logs</h2>
+          <span id="logsCount" class="pill">0</span>
+        </div>
+        <div id="logsList" class="panel-body list"></div>
+      </section>
+
+      <section class="panel glossary">
+        <div class="panel-header">
+          <h2>Penguin Terms</h2>
+          <span class="pill">Cheat Sheet</span>
+        </div>
+        <div class="panel-body glossary-list">
+          <div class="list-item"><strong>hatch</strong><span>Initialize the system/workspace.</span></div>
+          <div class="list-item"><strong>walk</strong><span>Start the gateway server.</span></div>
+          <div class="list-item"><strong>look</strong><span>Snapshot system status.</span></div>
+          <div class="list-item"><strong>slide start</strong><span>Create and run a task session.</span></div>
+          <div class="list-item"><strong>preen</strong><span>Run health checks.</span></div>
+          <div class="list-item"><strong>stash</strong><span>Ingest/search/ask knowledge.</span></div>
+          <div class="list-item"><strong>swim</strong><span>Connect or pair message channels.</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span id="refreshText">Last refresh: --</span>
+      <span class="dot"></span>
+      <span>Penguin Gateway</span>
+    </footer>
+
+    <script src="/dashboard/app.js"></script>
+  </body>
+</html>

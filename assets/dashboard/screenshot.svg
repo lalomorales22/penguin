@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0F18"/>
+      <stop offset="60%" stop-color="#0C1422"/>
+      <stop offset="100%" stop-color="#05070B"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#121C2B"/>
+      <stop offset="100%" stop-color="#0B121C"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.3" cy="0.2" r="0.8">
+      <stop offset="0%" stop-color="#4DA3FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4DA3FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <circle cx="140" cy="80" r="180" fill="url(#orb)"/>
+  <circle cx="1050" cy="580" r="220" fill="url(#orb)"/>
+
+  <rect x="60" y="40" width="1080" height="120" rx="18" fill="url(#panel)" stroke="#2B4A6B"/>
+  <rect x="80" y="70" width="280" height="16" rx="8" fill="#4DA3FF" opacity="0.7"/>
+  <rect x="80" y="98" width="360" height="10" rx="5" fill="#8FB2D6" opacity="0.6"/>
+
+  <rect x="880" y="64" width="230" height="80" rx="16" fill="#0E1826" stroke="#335377"/>
+  <rect x="902" y="88" width="120" height="10" rx="5" fill="#8FB2D6" opacity="0.6"/>
+  <rect x="902" y="108" width="90" height="10" rx="5" fill="#4DA3FF" opacity="0.7"/>
+
+  <rect x="60" y="190" width="350" height="210" rx="18" fill="url(#panel)" stroke="#2B4A6B"/>
+  <rect x="430" y="190" width="350" height="210" rx="18" fill="url(#panel)" stroke="#2B4A6B"/>
+  <rect x="800" y="190" width="340" height="210" rx="18" fill="url(#panel)" stroke="#2B4A6B"/>
+
+  <rect x="60" y="420" width="540" height="220" rx="18" fill="url(#panel)" stroke="#2B4A6B"/>
+  <rect x="620" y="420" width="520" height="220" rx="18" fill="url(#panel)" stroke="#2B4A6B"/>
+
+  <rect x="90" y="230" width="220" height="12" rx="6" fill="#4DA3FF" opacity="0.6"/>
+  <rect x="90" y="252" width="260" height="10" rx="5" fill="#8FB2D6" opacity="0.5"/>
+
+  <rect x="460" y="230" width="210" height="12" rx="6" fill="#4DA3FF" opacity="0.6"/>
+  <rect x="460" y="252" width="240" height="10" rx="5" fill="#8FB2D6" opacity="0.5"/>
+
+  <rect x="830" y="230" width="200" height="12" rx="6" fill="#4DA3FF" opacity="0.6"/>
+  <rect x="830" y="252" width="240" height="10" rx="5" fill="#8FB2D6" opacity="0.5"/>
+</svg>
